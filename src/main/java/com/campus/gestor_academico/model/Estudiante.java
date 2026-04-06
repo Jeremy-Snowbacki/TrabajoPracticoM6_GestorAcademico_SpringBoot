@@ -1,0 +1,23 @@
+package com.campus.gestor_academico.model;
+
+import jakarta.persistence.*;
+
+@Entity //  Define que esta clase es una entidad JPA
+public class Estudiante {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY) 
+    private Long id;
+    private String nombre;
+    private String email;
+
+    //  Getters y setters para acceder y modificar los datos
+    public Long getId() { return id; }
+    public void setId(Long id) { this.id = id; }
+
+    public String getNombre() { return nombre; }
+    public void setNombre(String nombre) { this.nombre = nombre; }
+
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
+}
